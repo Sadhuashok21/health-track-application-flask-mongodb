@@ -1,0 +1,1 @@
+MONGO_URI = "mongodb+srv://Ashok:Ashokkumar21@cluster0.ptmbo55.mongodb.net/health_tracker?retryWrites=true&w=majority&appName=Cluster0"
